@@ -10,4 +10,4 @@ Wichtiger ist aber, dass die Kommandos von cmd_vel_ackermann_bridge_node kommen.
 
 ![Steuerung des Modells](http://abload.de/img/controlling_ackermann9rkaj.png)
 
-Beide Nodes lesen das cmd_vel Topic, was z.B. vom turtlebot_teleop_keyboard node veröffentlicht wird, aber auch vom Fahrzeug im Simulator. Warum das Fahrzeug dieses Topic veröffentlicht weiß ich noch nicht aber ich vermute mal das zeigt einfach an, wie das Fahrzeug sich tatsächlich bewegt hat(?)
+Beide Nodes lesen das cmd_vel Topic, was z.B. vom turtlebot_teleop_keyboard node veröffentlicht wird, aber auch vom move_base_node im Simulator. move_base_node hat die Daten von den Navigation_goals.
